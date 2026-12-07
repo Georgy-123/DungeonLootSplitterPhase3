@@ -1,0 +1,109 @@
+* {
+    box-sizing: border-box;
+    font-family: Georgia, serif;
+}
+
+body {
+    max-width: 480px;
+    background-color: #222222;
+    color: #c2c2c2;
+    line-height: 1.6;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+header {
+    margin-bottom: 1rem;
+}
+
+main {
+    display: grid;
+    gap: 1rem;
+}
+
+.panel {
+    border: 2px solid #3f5d5e;
+    padding: 1rem;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+label {
+    margin-bottom: 10px;
+    font-size: 0.9rem;
+    color: #93abd8;
+}
+
+input {
+    color: #ffffff;
+    width: 100%;
+    background-color: #263236;
+    border: 2px solid #3f5d5e;
+    font-size: 1rem;
+    padding: 0.2rem 0.2rem;
+}
+
+input:focus {
+    outline: none;
+    border-color: #c8f3f7;
+}
+
+#lootRows {
+    display: contents;
+}
+
+.loot-table {
+    display: grid;
+    grid-template-columns: 3fr 1fr 1fr 1fr;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+.loot-header {
+    font-weight: 600;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 0.25rem;
+}
+
+.loot-row {
+    display: contents;
+}
+
+.loot-cell {
+    padding: 0.25rem 0;
+}
+
+.loot-cell button {
+    width: 100%;
+}
+
+button:disabled {
+    background-color: #141414;
+    border-color: #262d30;
+    color: #344849;
+    cursor: not-allowed;
+}
+
+#reset-button {
+    color: rgb(196, 120, 120);
+}
+
+.hidden {
+    display: none;
+}
+
+@media (min-width: 768px) {
+    body {
+        max-width: 960px;
+    }
+
+    main {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+    }
+
+    .reflection {
+        grid-column: span 2;
+    }
+}
